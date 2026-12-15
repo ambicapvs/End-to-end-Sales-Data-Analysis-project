@@ -86,8 +86,4 @@ While the exact figures depend on running the queries against your copy of the d
 5. Build the visuals listed in the Power BI Dashboard section above, using DAX measures that mirror the SQL aggregations (e.g., `Total Revenue = SUM(pizza_sales[total_price])`).
 6. Add slicers for date, pizza category, and pizza size so the dashboard can be filtered interactively.
 
-## Possible Next Steps
-- Add a query/visual to break down revenue by hour of day to optimize staffing during peak hours.
-- Build a view or stored procedure for the top-line KPIs so Power BI always pulls pre-aggregated, refreshed data.
-- Set up a scheduled refresh in Power BI Service so the dashboard updates automatically as new orders are added to MySQL.
-- Layer in cost data (if available) to calculate profit margin by pizza, not just revenue.
+
